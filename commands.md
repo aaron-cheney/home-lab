@@ -35,16 +35,16 @@ Prints the Mac's IPv4 address on Wi-Fi (en0).
 Make a folder (`-p` = no error if it already exists).
 
 ### `cd <folder>`
-Change directory. `cd ~` = go home.
+Change directory. `cd ~` will change the directory to  home.
 
 ### `ls`
 List files. `ls ~/whatever*` lists files matching a pattern.
 
 ### `cat <file>`
-Print a file's contents to the screen.
+Prints a file's contents to the screen.
 
 ### `rm <file>`
-Delete a file. No trash can, so it's gone.
+Deletes a file. Use carefully -  No trash can, so it's gone.
 
 ### `nano <file>`
 Open a file in the nano text editor.
@@ -104,11 +104,11 @@ Always read `git status` before `git add`. Never commit passwords, keys, or reco
 Run one command with admin rights (asks for *your* password).
 
 ### `sudo apt update`
-Refresh the list of available packages.
+Refreshes the list of available packages and their latest versions.
 
 ### `sudo apt install <package>`
-Install a package.
+Installs software packages.
 
 ### `rmdir <folder>`
-Delete an **empty** folder.
+Deletes an **empty** folder.
 
