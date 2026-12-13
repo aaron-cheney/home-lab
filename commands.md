@@ -82,5 +82,33 @@ Change the key's passphrase (public key stays the same).
 ### `ssh -T git@github.com`
 Test the SSH connection to GitHub. Verify the fingerprint against GitHub's docs the first time.
 
-sudo apt update
-sudo apt install -y open-vm-tools-desktop
+
+### `git remote -v`
+List remotes (where the GitHub copy lives).
+
+### `git remote remove <name>`
+Delete a remote (e.g., a typo like `orgin`).
+
+### Git workflow: edit → add → commit → push
+```
+git status
+git add <file>
+git commit -m "message"
+git push
+```
+Always read `git status` before `git add`. Never commit passwords, keys, or recovery codes.
+
+## Admin
+
+### `sudo <command>`
+Run one command with admin rights (asks for *your* password).
+
+### `sudo apt update`
+Refresh the list of available packages.
+
+### `sudo apt install <package>`
+Install a package.
+
+### `rmdir <folder>`
+Delete an **empty** folder.
+
